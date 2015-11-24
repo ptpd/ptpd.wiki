@@ -1,9 +1,5 @@
 The PTP daemon (PTPd) implements the Precision Time protocol (PTP) as defined by the IEEE 1588 standard. PTP was developed to provide very precise time coordination of LAN connected computers.
 
-[[members]]
-[[download_button]]
-
-
 <br>
 
 ##PTP FAQ##
@@ -64,8 +60,11 @@ The project does not endorse or verify any particular vendor's Grand Master Cloc
 Several different models are available from a number of vendors including:
 
 [EndRun](http://www.endruntechnologies.com)
+
 [Meinberg](http://www.meinbergglobal.com)
+
 [Spectracom](http://www.spectracomcorp.com)
+
 [Symmetricom](http://www.symmetricom.com)
 
 * What are you planning for upcoming releases?
