@@ -69,4 +69,3 @@ Several different models are available from a number of vendors including:
 
 * What are you planning for upcoming releases?
 
-[DevelopmentPlans]
