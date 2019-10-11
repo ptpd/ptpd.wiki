@@ -2,7 +2,7 @@ The PTP daemon (PTPd) implements the Precision Time protocol (PTP) as defined by
 
 <br>
 
-##PTP FAQ##
+## PTP FAQ ##
 
 * What is PTP?
 
